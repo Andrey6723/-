@@ -3,7 +3,7 @@ import os
 import random
     
 # Инициализация бота с использованием его токена
-bot = telebot.TeleBot("8490652411:AAELrvbKcnufqpGhvJCUak_4f3T9Tv5fwuI")
+bot = telebot.TeleBot("")
 
 mem_count = 0
 
